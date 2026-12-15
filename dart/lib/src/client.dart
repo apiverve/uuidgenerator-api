@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [count] - Number of UUIDs to generate [min: 1, max: 100]
-/// * [version] - UUID version (only version 4 currently supported)
+/// * [version] - UUID version: 4 (random, the default) or 7 (RFC 9562, Unix-millisecond timestamp first so IDs sort by creation time)
 /// * [format] - Output format
 class UuidgeneratorClient {
   final String apiKey;

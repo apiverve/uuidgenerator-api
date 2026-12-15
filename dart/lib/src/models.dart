@@ -61,6 +61,7 @@ class UuidgeneratorData {
   num? version;
   String? format;
   String? variant;
+  String? rfc;
 
   UuidgeneratorData({
     this.uuids,
@@ -68,6 +69,7 @@ class UuidgeneratorData {
     this.version,
     this.format,
     this.variant,
+    this.rfc,
   });
 
   factory UuidgeneratorData.fromJson(Map<String, dynamic> json) => UuidgeneratorData(
@@ -76,6 +78,7 @@ class UuidgeneratorData {
       version: json['version'],
       format: json['format'],
       variant: json['variant'],
+      rfc: json['rfc'],
     );
 }
 
