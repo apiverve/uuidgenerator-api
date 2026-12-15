@@ -46,6 +46,9 @@ namespace APIVerve.API.UUIDGenerator
 
         [JsonProperty("variant")]
         public string Variant { get; set; }
+
+        [JsonProperty("rfc")]
+        public string Rfc { get; set; }
     }
 
     public partial class Premium

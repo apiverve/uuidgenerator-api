@@ -17,7 +17,7 @@ namespace APIVerve.API.UUIDGenerator
         public int? Count { get; set; }
 
         /// <summary>
-        /// UUID version (only version 4 currently supported)
+        /// UUID version: 4 (random, the default) or 7 (RFC 9562, Unix-millisecond timestamp first so IDs sort by creation time)
         /// </summary>
         [JsonProperty("version")]
         public int? Version { get; set; }
