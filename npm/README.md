@@ -1,6 +1,6 @@
 # UUID Generator API
 
-UUID Generator is a UUID generator API that produces random RFC 4122 version 4 UUIDs on demand. Request single IDs or batches in standard lowercase, uppercase, or strings without hyphens.
+UUID Generator is a UUID generator API that produces random version 4 UUIDs, or time-ordered version 7 UUIDs (RFC 9562), on demand. Request single IDs or batches in standard lowercase, uppercase, or strings without hyphens.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/uuidgenerator.svg)](https://www.npmjs.com/package/@apiverve/uuidgenerator)
 
@@ -126,16 +126,17 @@ async function makeRequest() {
   "error": null,
   "data": {
     "uuids": [
-      "fd874c4e-4fc2-4a65-ab1e-46c7a141c3c3",
-      "59f31559-dd12-46ff-a3d1-d7bd5eddb09b",
-      "f09b5f16-1b68-4082-acbc-38ce08de2fe4",
-      "c8c1b3d8-e927-43a7-840c-ced3964ca95f",
-      "aa3cb61e-096f-46fa-a12c-5f2b696186fb"
+      "d33c14e5-f1cc-4b1d-a7fc-e21931f9e194",
+      "7b6b640a-ff43-464f-948c-60f17edeee5e",
+      "73f06bee-3297-4753-a8e7-5cc7284688e2",
+      "d0e4238e-3f49-436e-b722-145ece5fc319",
+      "77075cad-15cb-4d8e-ac7c-6fbab137e43f"
     ],
     "count": 5,
     "version": 4,
     "format": "default",
-    "variant": "RFC 4122"
+    "variant": "RFC 4122",
+    "rfc": "RFC 9562"
   }
 }
 ```

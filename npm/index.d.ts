@@ -30,6 +30,7 @@ declare module '@apiverve/uuidgenerator' {
       version: number | null;
       format:  null | string;
       variant: null | string;
+      rfc:     null | string;
   }
 
   export default class uuidgeneratorWrapper {
