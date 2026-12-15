@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_uuidgenerator"
-  spec.version       = "1.2.7"
+  spec.version       = "1.2.8"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "UUID Generator API - Ruby Client"
-  spec.description   = "UUID Generator is a UUID generator API that produces random RFC 4122 version 4 UUIDs on demand. Request single IDs or batches in standard lowercase, uppercase, or strings without hyphens."
+  spec.description   = "UUID Generator is a UUID generator API that produces random version 4 UUIDs, or time-ordered version 7 UUIDs (RFC 9562), on demand. Request single IDs or batches in standard lowercase, uppercase, or strings without hyphens."
   spec.homepage      = "https://apiverve.com/marketplace/uuidgenerator?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
